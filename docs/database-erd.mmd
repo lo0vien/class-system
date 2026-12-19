@@ -1,0 +1,18 @@
+erDiagram
+    ROLES ||--o{ USERS : role
+    USERS ||--o{ BOOKINGS : submits
+    ROOMS ||--o{ BOOKINGS : reserved
+    COURSES ||--o{ BOOKINGS : related
+    ROOMS ||--o{ COURSE_SCHEDULES : hosts
+    COURSES ||--o{ COURSE_SCHEDULES : scheduled
+    USERS ||--o{ COURSE_SCHEDULES : teaches
+    BOOKINGS ||--o{ APPROVALS : receives
+    USERS ||--o{ APPROVALS : decides
+    BOOKINGS ||--o{ RESCHEDULE_REQUESTS : changes
+    USERS ||--o{ RESCHEDULE_REQUESTS : requests
+    USERS ||--o{ NOTIFICATIONS : receives
+    USERS ||--o{ ACTIVITY_LOGS : performs
+    ACADEMIC_PERIODS ||--o{ CLASS_COURSES : activates
+    USERS ||--o{ CLASS_COURSES : komti_receives
+    COURSES ||--o{ CLASS_COURSES : assigned_to_komti
+    USERS ||--o{ ACADEMIC_PERIODS : creates
