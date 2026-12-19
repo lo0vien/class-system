@@ -1,0 +1,17 @@
+
+.git
+.github
+.env
+.env.*
+!.env.example
+vendor
+node_modules
+class_backup.sql
+*.sql
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+public/hot
+public/storage
+.vercel
